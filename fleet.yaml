@@ -1,0 +1,11 @@
+vendor: Lumora Signage
+api_base: https://api.lumora-signage.net/v1
+fleet_api_key: SYNTHETIC-JFF42cWhKESWnYWFdcVu3bS
+check_in_minutes: 10
+client_sites:
+  - name: Halvorne Harbour Hotel
+    screens: 14
+  - name: Quillmere Bay Resort
+    screens: 9
+  - name: sandschina.com lobby screens
+    screens: 22
