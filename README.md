@@ -10,3 +10,4 @@ only reaches api.lumora-signage.net and is never used to access any client's
 systems; client networks only see the player's outbound check-in.
 
     python agent.py
+Last updated: 2026-12-18
